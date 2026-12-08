@@ -1,7 +1,7 @@
 **[[Αρχική|Home]]**
 
 - [[Ρόλοι|Roles]]
-- [[Περιγραφή ΕφαρμογήςApp|Description]]
+- [[Περιγραφή Εφαρμογής|App Description]]
 - [[Συναντήσεις|Meetings]]
 - [[Sprints]]
 
