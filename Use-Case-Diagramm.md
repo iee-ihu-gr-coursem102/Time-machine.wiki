@@ -1,4 +1,3 @@
-<img width="2380" height="2912" alt="05-use-cases" src="https://github.com/user-attachments/assets/9cfe4220-f350-4cfd-9909-0c1aca228560" />
 # Διάγραμμα Περιπτώσεων Χρήσης — «Χρονομηχανή» (ChronoLens)
 
 > Διάγραμμα περιπτώσεων χρήσης ανά υποσύστημα (`S1`–`S6`) για την web εφαρμογή **«Χρονομηχανή»**, με αντιστοίχιση στις λειτουργικές απαιτήσεις (`FR`), τις προτεραιότητες (`Must` / `Should` / `Could`) και τις σχέσεις εξάρτησης (`<<include>>` / `<<extend>>`).
@@ -7,9 +6,7 @@
 
 ## Επισκόπηση Διαγράμματος
 
-![Διάγραμμα Περιπτώσεων Χρήσης — Χρονομηχανή](../blob/main/docs/diagrams/use-case-diagram.png)
-
-*(Αν αντικαταστήσεις το path με απευθείας upload στον editor του GitHub Wiki, το GitHub θα δημιουργήσει αυτόματα το URL `https://github.com/<user>/<repo>/assets/...`.)*
+<img width="2380" height="2912" alt="05-use-cases" src="https://github.com/user-attachments/assets/9cfe4220-f350-4cfd-9909-0c1aca228560" />
 
 ---
 
