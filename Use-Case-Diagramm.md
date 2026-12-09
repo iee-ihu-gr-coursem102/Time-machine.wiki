@@ -6,7 +6,13 @@
 
 ## Επισκόπηση Διαγράμματος
 
-<img width="2380" height="2912" alt="05-use-cases" src="https://github.com/user-attachments/assets/9cfe4220-f350-4cfd-9909-0c1aca228560" />
+<p align="center">
+  <a href="images/diagrams/05-use-cases.svg" target="_blank" title="Κάντε κλικ για άνοιγμα σε πλήρη οθόνη και zoom">
+    <img src="images/diagrams/05-use-cases.svg" alt="Διάγραμμα Περιπτώσεων Χρήσης — Χρονομηχανή" width="800" />
+  </a>
+  <br />
+  <em>Κάντε κλικ πάνω στο διάγραμμα για προβολή σε πλήρη οθόνη (χρησιμοποιήστε <code>Ctrl + ροδέλα ποντικιού</code> για απεριόριστο zoom).</em>
+</p>
 
 ---
 
