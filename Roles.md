@@ -17,7 +17,7 @@
 | Μέλος | Ρόλοι |
 |---|---|
 | Βαφειάδου Ιωάννα | Back End, Front End, UI Designer, Tester |
-| Βλατή Γεωργία-Μαρία | Project Manager, Back End, Tester |
+| Βλατή Γεωργία-Μαρία | Project Manager, Tester |
 | Λαμπαδάς Σωκράτης | Front End, UI Designer, Tester |
 | Παπαβασιλείου Γεώργιος | Project Manager, Back End, UI Designer, Tester |
 | Πετσαλάκης Βασίλειος | Front End, Tester |
