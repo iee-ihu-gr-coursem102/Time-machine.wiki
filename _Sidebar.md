@@ -1,4 +1,5 @@
-**[[1ο Παραδοτέο]]**
+
+1ο Παραδοτέο 
 - [[Περιγραφή Εφαρμογής|App Description]]
 - [[Ρόλοι|Roles]]
 - [[Λειτουργικές Απαιτήσεις-Συνεισφορά των Μελών|Functional requirements - Member contribution]]
@@ -7,5 +8,6 @@
 
 
 **[[Αρχική|Home]]**
+
 - [[Συναντήσεις|Meetings]]
 - [[Sprints]]
