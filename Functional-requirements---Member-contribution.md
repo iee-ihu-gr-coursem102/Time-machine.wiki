@@ -1,3 +1,6 @@
+
+[03-requirements.xlsx](https://github.com/user-attachments/files/36293889/03-requirements.xlsx)
+
 # Λειτουργικές Απαιτήσεις — Χρονομηχανή
 
 📊 **[Λήψη / Άνοιγμα αρχείου Excel (`03-requirements.xlsx`)](https://github.com/user-attachments/files/36066659/03-requirements.xlsx)**
