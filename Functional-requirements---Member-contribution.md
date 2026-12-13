@@ -16,7 +16,7 @@
 | Μέλος Ομάδας | Ρόλοι | Απαιτήσεις Back End | Απαιτήσεις Front End | Σύνολο |
 | :--- | :--- | :---: | :---: | :---: |
 | Βαφειάδου Ιωάννα | Back End, Front End, UI Designer, Tester | 29 | 25 | 54 |
-| Λαμπαδάς Σωκράτης | Front End, UI Designer, Tester | 29 | 25 | 54 |
+| Λαμπαδάς Σωκράτης | Back End, Front End, UI Designer, Tester | 29 | 25 | 54 |
 | Παπαβασιλείου Γεώργιος | Project Manager, Back End, UI Designer, Tester | 29 | 0 | 29 |
 | Φυντριλάκης Ανδρέας | Back End, Tester | 29 | 0 | 29 |
 | Πετσαλάκης Βασίλειος | Front End, Tester | 0 | 25 | 25 |
